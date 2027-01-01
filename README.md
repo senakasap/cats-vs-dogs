@@ -22,7 +22,7 @@ We trained convolutional neural networks to classify images from the
 | Same CNN on grayscale images | 85.43% |
 | MobileNetV2 (transfer learning) | 88.74% |
 
-Full results and discussion are in the [report](report/EEE443 FINAL PROJECT REPORT.pdf).
+Full results and discussion are in the [report](report/EEE443_FINAL_PROJECT_REPORT.pdf).
 
 ## Repository structure
 
